@@ -1,0 +1,140 @@
+/* ---------- Reset ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------- Global ---------- */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+    line-height: 1.6;
+    padding-bottom: 40px;
+}
+
+/* ---------- Layout ---------- */
+section, header {
+    width: 900px;
+    max-width: 90%;
+    margin: 25px auto;
+    background: white;
+    padding: 25px 30px;
+    border-radius: 6px;
+    border: 1px solid #e2e2e2;
+}
+
+/* ---------- Header ---------- */
+header {
+    text-align: center;
+    border-top: 6px solid #3c4a63;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: #1e13ee;
+}
+
+header p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #1e13ee;
+}
+
+/* ---------- Section Titles ---------- */
+section h2 {
+    font-size: 1.4rem;
+    color: #1e13ee;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+.profile{
+    display: flex;
+    justify-content: flex-end;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    text-align: right;
+}
+.profile img{
+     width: 120px; 
+      /*optional  */
+      border-radius: 50%;
+      /* optional */
+    
+}
+
+
+/* ---------- Contact Info ---------- */
+#contact-info ul {
+    list-style: none;
+}
+
+#contact-info li {
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+#contact-info a {
+    color: #336699;
+    text-decoration: none;
+}
+
+#contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Experience & Education ---------- */
+#experience div,
+#education div {
+    margin-bottom: 22px;
+}
+
+#experience h3,
+#education h3 {
+    margin:3px 0 ;
+    
+    color: #2e3c52;
+}
+
+#experience p,
+#education p {
+    color: #2e3c52;
+    margin: 3px 0;
+}
+
+#experience ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+#experience ul li {
+    margin-bottom: 6px;
+    color: #444;
+}
+
+/* ---------- Skills ---------- */
+#skills ul {
+    list-style: none;
+}
+
+#skills li {
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+
+
+
+/* ---------- Footer ---------- */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #777;
+}
